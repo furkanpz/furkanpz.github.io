@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://furkanpz.github.io/sitemap.xml

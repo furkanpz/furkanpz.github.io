@@ -1,1 +1,0 @@
-# furkanpz.github.io
